@@ -1,10 +1,11 @@
 import React from "react";
 import Dashboard from "./pages/Dashboard";
-import { Route, Routes } from "react-router-dom";
+import LandingPage from "./pages/LandingPage";
 function App() {
   return (
     <>
-      <Dashboard />
+      <LandingPage />
+      {/* <Dashboard /> */}
     </>
   );
 }

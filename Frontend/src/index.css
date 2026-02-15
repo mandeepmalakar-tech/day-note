@@ -30,8 +30,10 @@
     font-family: 'Inter-Variable-Medium';
     src: url("./assets/fonts/InterDisplay-Medium.ttf");
 }
-
-
+@font-face {
+    font-family: 'TASA-ORBIT';
+    src: url("./assets/fonts/TASAOrbiterDeck-Bold-BF64891cba35ec7.otf");
+}
 
 @theme{
     --font-SFRegular: 'SF-Regular';
@@ -40,6 +42,7 @@
     --font-Outfit: "Outfit-thin";
     --font-FalseOpen: 'False-open';
     --font-InterVariableMedium: 'Inter-Variable-Medium';
+    --font-TASA-ORBIT: 'TASA-ORBIT';
 }
 
 
