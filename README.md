@@ -99,8 +99,8 @@ Notes App/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/tagda-coder/Notes-App.git
-cd Notes-App
+git clone https://github.com/mandeepmalakar-tech/day-note.git
+cd day-note
 ```
 
 ### 2. Configure the backend
